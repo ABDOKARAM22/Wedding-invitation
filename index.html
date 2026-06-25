@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmoud & Rawnaa — 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,200;0,300;1,200;1,300&family=Raleway:wght@200;300;400&family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@300;400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       INTRO / CINEMATIC OPENING SCREEN
+  ═══════════════════════════════════════ -->
+  <div id="intro-screen" role="button" tabindex="0" aria-label="Enter wedding invitation">
+
+    <video id="intro-video" class="fullscreen-video"  playsinline preload="auto">
+      
+        <source src="assets/videos/intro-video.mp4" type="video/mp4" />
+     
+    </video>
+
+    <!-- Animated gradient background (shown when no video) -->
+    <!-- <div class="intro-gradient-bg"></div> -->
+
+    <!-- Subtle dark overlay for text readability -->
+    <!-- <div class="video-overlay"></div> -->
+
+    <!-- Centered intro content -->
+
+    <!-- <div class="intro-content">
+      <p class="intro-eyebrow" id="intro-eyebrow">Wedding Invitation</p>
+
+      <div class="intro-names-wrap" id="intro-names">
+        <h1 class="intro-name-ar">Mahmoud</h1>
+        <div class="intro-ampersand">
+          <span class="ampersand-line"></span>
+          <span class="ampersand-symbol">و</span>
+          <span class="ampersand-line"></span>
+        </div>
+        <h1 class="intro-name-ar">Rawnaa</h1>
+      </div>
+
+      <p class="intro-date" id="intro-date">15 August · 2026</p>
+
+      <div class="intro-enter" id="intro-enter">
+        <div class="enter-circle">
+          <svg class="enter-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <line x1="12" y1="5" x2="12" y2="19"/>
+            <polyline points="19 12 12 19 5 12"/>
+          </svg>
+        </div>
+        <span class="enter-label">Tap to Enter</span>
+      </div>
+    </div> -->
+
+    <!-- Decorative corner ornaments -->
+    <div class="corner corner--tl"></div>
+    <div class="corner corner--tr"></div>
+    <div class="corner corner--bl"></div>
+    <div class="corner corner--br"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+       MAIN PAGE
+  ═══════════════════════════════════════ -->
+  <main id="main-page" aria-hidden="true">
+
+    <!-- ── MUSIC TOGGLE ── -->
+    <button class="music-btn" id="music-btn" aria-label="Toggle background music">
+      <svg class="music-icon music-icon--on" id="music-icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M9 18V5l12-2v13"/>
+        <circle cx="6" cy="18" r="3"/>
+        <circle cx="18" cy="16" r="3"/>
+      </svg>
+      <svg class="music-icon music-icon--off" id="music-icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" style="display:none">
+        <path d="M9 18V5l12-2v13"/>
+        <circle cx="6" cy="18" r="3"/>
+        <circle cx="18" cy="16" r="3"/>
+        <line x1="2" y1="2" x2="22" y2="22"/>
+      </svg>
+    </button>
+
+    <!-- Background audio -->
+    <audio id="bg-music" loop preload="none" autoplay>
+      
+        <!-- Place your wedding music here: -->
+        <source src="assets/music/wedding-music.mp3" type="audio/mpeg" />
+     
+    </audio>
+
+
+    <!-- ═══════════════════════════════════
+         SECTION 1: HERO (Full viewport video)
+    ═══════════════════════════════════ -->
+    <section id="hero">
+
+      <video id="hero-video" class="fullscreen-video" autoplay muted loop playsinline preload="auto">
+        
+          <source src="assets/videos/hero-video.mp4" type="video/mp4" />
+       
+      </video>
+
+      <!-- Gradient background when no video -->
+      <!-- <div class="hero-gradient-bg"></div> -->
+
+      <!-- Subtle overlay for text readability only -->
+      <!-- <div class="video-overlay video-overlay--hero"></div> -->
+
+      <!-- Hero text content -->
+      <div class="hero-content" id="hero-content">
+        <p class="hero-eyebrow reveal-fade">The Wedding of</p>
+
+        <!-- hero-names uses its own JS-driven cinematic animation; NOT using reveal-up -->
+        <div class="hero-names" id="hero-names">
+          <h2 class="hero-name-ar">Mahmoud</h2>
+          <div class="hero-divider">
+            <span class="hero-divider-line"></span>
+            <span class="hero-divider-ornament">✦</span>
+            <span class="hero-divider-line"></span>
+          </div>
+          <h2 class="hero-name-ar">Rawnaa</h2>
+        </div>
+
+        <p class="hero-date reveal-fade">15 August 2026 · Cairo</p>
+
+        <a href="#countdown" class="hero-scroll-cue reveal-fade" aria-label="Scroll down">
+          <span class="scroll-line"></span>
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- ═══════════════════════════════════
+         SECTION 2: COUNTDOWN
+    ═══════════════════════════════════ -->
+    <section id="countdown" class="section section--dark">
+      <div class="section-inner">
+        <span class="eyebrow reveal-fade">Countdown</span>
+        <h2 class="section-title reveal-up">Until <em>Our Big Day</em></h2>
+
+        <div class="countdown-grid reveal-up" id="countdown-grid">
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-days">--</span>
+            <span class="cd-label">Days</span>
+          </div>
+          <span class="cd-sep">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-hours">--</span>
+            <span class="cd-label">Hours</span>
+          </div>
+          <span class="cd-sep">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-mins">--</span>
+            <span class="cd-label">Minutes</span>
+          </div>
+          <span class="cd-sep">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-secs">--</span>
+            <span class="cd-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════
+         SECTION 3: OUR STORY
+    ═══════════════════════════════════ -->
+    <!-- <section id="story" class="section section--light">
+      <div class="section-inner section-inner--narrow">
+        <span class="eyebrow reveal-fade">Our Story</span>
+        <h2 class="section-title reveal-up">A Story of <em>Love</em></h2>
+
+        <p class="story-intro reveal-fade">
+          بعض قصص الحب تُكتب في لحظة نظرة واحدة. قصتنا كُتبت في اللحظات الهادئة، والضحكات المشتركة، واليقين الذي نما بيننا — ببطء، ثم دفعةً واحدة.
+        </p>
+
+        <div class="timeline">
+          <div class="timeline-track"></div>
+
+          <div class="timeline-item reveal-side">
+            <div class="timeline-year">٢٠٢٢</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <strong class="timeline-heading">اللقاء الأول</strong>
+              <p>غريبان في المكان ذاته، لم يكن أيٌّ منا يعلم أن الحياة على وشك التغيير للأبد.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-side">
+            <div class="timeline-year">٢٠٢٣</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <strong class="timeline-heading">الوقوع في الحب</strong>
+              <p>محادثات طويلة تمتد إلى ما بعد منتصف الليل. ذلك النوع من المعرفة الذي لا يحتاج إلى كلمات.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-side">
+            <div class="timeline-year">٢٠٢٤</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <strong class="timeline-heading">السؤال</strong>
+              <p>تحت النجوم، بقلب مليء باليقين، طُرح السؤال الأهم — وجاء الجواب.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-side">
+            <div class="timeline-year">٢٠٢٦</div>
+            <div class="timeline-dot timeline-dot--gold"></div>
+            <div class="timeline-body">
+              <strong class="timeline-heading">يبدأ الأبد</strong>
+              <p>والآن ندعوكم — أعزاءنا — لتكونوا شهوداً على بداية أبديتنا.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <section id="location" class="section section--light">
+    <div class="section-inner">
+
+        <span class="eyebrow reveal-fade">
+            LOCATION
+        </span>
+
+        <h2 class="section-title reveal-up">
+            Find <em>Us</em>
+        </h2>
+
+        <p class="section-body reveal-fade">
+            We look forward to celebrating this special day with you.
+            Join us at our wedding venue.
+        </p>
+
+        <div class="location-card reveal-up">
+
+            <div class="location-details">
+                <h3>Wedding Venue</h3>
+
+                <p>
+                    Grand Royal Hall
+                </p>
+
+                <p>
+                    Port Said, Egypt
+                </p>
+
+                <a
+                    href="https://maps.app.goo.gl/uXt1wiygYkWeLpCw7"
+                    target="_blank"
+                    class="btn-primary"
+                >
+                    OPEN IN GOOGLE MAPS
+                </a>
+            </div>
+
+            <div class="map-wrapper">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.223831815264!2d31.234912699999995!3d29.9729967!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145847bf23c12161%3A0xe465578b6b4f741e!2z2YbYp9iv2Yog2KfZhNmF2LnYp9iv2Yog2YTYttio2KfYtyDYp9mE2YLZiNin2Kog2KfZhNmF2LPZhNit2Kk!5e0!3m2!1sar!2seg!4v1782377323208!5m2!1sar!2seg"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+    <!-- ═══════════════════════════════════
+         SECTION 4: EVENT DETAILS
+    ═══════════════════════════════════ -->
+    <section id="details" class="section section--blush">
+      <div class="section-inner">
+        <span class="eyebrow reveal-fade">Save the Date</span>
+        <h2 class="section-title reveal-up">Celebration <em>Details</em></h2>
+
+                    <div class="details-grid">
+            <div class="detail-card reveal-up">
+              <div class="detail-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                  <rect x="3" y="4" width="18" height="18" rx="2"/>
+                  <line x1="16" y1="2" x2="16" y2="6"/>
+                  <line x1="8" y1="2" x2="8" y2="6"/>
+                  <line x1="3" y1="10" x2="21" y2="10"/>
+                </svg>
+              </div>
+              <span class="detail-label">DATE</span>
+              <p class="detail-value">Saturday<br>15 August</p>
+              <span class="detail-sub">2026</span>
+            </div>
+
+            <div class="detail-card reveal-up" style="--delay: 0.1s">
+              <div class="detail-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                  <circle cx="12" cy="12" r="9"/>
+                  <polyline points="12,7 12,12 15,15"/>
+                </svg>
+              </div>
+              <span class="detail-label">TIME</span>
+              <p class="detail-value">7:00 PM</p>
+              <span class="detail-sub">Doors open at 6:30 PM</span>
+            </div>
+
+            <div class="detail-card reveal-up" style="--delay: 0.2s">
+              <div class="detail-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <span class="detail-label">VENUE</span>
+              <p class="detail-value">Grand Royal Hall</p>
+              <span class="detail-sub">Port Said, Egypt</span>
+            </div>
+
+            <div class="detail-card reveal-up" style="--delay: 0.3s">
+              <div class="detail-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </div>
+              <span class="detail-label">DRESS CODE</span>
+              <p class="detail-value">Black Tie</p>
+              <span class="detail-sub">Formal Evening Attire</span>
+            </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════
+         SECTION 5: MESSAGES WALL
+    ═══════════════════════════════════ -->
+    <section id="messages" class="section section--light">
+      <div class="section-inner section-inner--narrow">
+        <span class="eyebrow reveal-fade">Love letters</span>
+        <h2 class="section-title reveal-up">Write your <em>message</em></h2>
+
+        <p class="section-body reveal-fade">
+         Share your congratulations with Mahmoud and Rawnaa. Your words will become part of their story.
+        </p>
+
+        <div class="message-form reveal-up">
+          <input type="text" id="msg-name" placeholder="اسمك" maxlength="60" autocomplete="off" />
+          <textarea id="msg-text" placeholder="اكتب رسالتك للعروسين…" rows="4" maxlength="400"></textarea>
+          <button class="btn-primary" id="send-msg-btn">Send your congratulations</button>
+        </div>
+
+        <!-- <div class="messages-wall" id="messages-wall"></div> -->
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════
+         SECTION 6: RSVP
+    ═══════════════════════════════════ -->
+    <section id="rsvp" class="section section--dark">
+      <div class="section-inner section-inner--narrow">
+        <span class="eyebrow reveal-fade">RSVP</span>
+        <h2 class="section-title reveal-up">Will You <em>Join Us?</em></h2>
+
+        <div class="rsvp-form reveal-up" id="rsvp-form">
+
+          <div class="form-row">
+            <input type="text" id="rsvp-name" placeholder="الاسم الكامل" maxlength="80" />
+          </div>
+          <div class="form-row">
+            <input type="email" id="rsvp-email" placeholder="البريد الإلكتروني" dir="ltr" />
+          </div>
+          <div class="form-row">
+            <input type="number" id="rsvp-guests" placeholder="عدد الضيوف" min="1" max="10" />
+          </div>
+
+          <div class="form-row">
+            <p class="form-label">RSVP</p>
+            <div class="attendance-toggle">
+              <button class="attend-btn" data-val="yes" id="attend-yes">يسعدنا الحضور</button>
+              <button class="attend-btn" data-val="no" id="attend-no">نعتذر عن الحضور</button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <input type="text" id="rsvp-dietary" placeholder="اي ملحوظات (اختياري)" />
+          </div>
+
+          <button class="btn-primary" id="rsvp-submit-btn">Confirm Response</button>
+        </div>
+
+        <div class="rsvp-success" id="rsvp-success" aria-live="polite">
+          <span class="rsvp-success-ornament">✦</span>
+          <p>شكراً جزيلاً، تم استلام ردكم. يسعدنا احتفالكم معنا.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════
+         SECTION 7: CONTACT
+    ═══════════════════════════════════ -->
+    <!-- <section id="contact" class="section section--light">
+      <div class="section-inner section-inner--center">
+        <div class="gold-rule reveal-fade"></div>
+        <span class="eyebrow reveal-fade">Contact Us</span>
+        <h2 class="section-title reveal-up">Any <em>Questions?</em></h2>
+
+        <p class="section-body reveal-fade">
+          يسعدنا مساعدتكم في أي شيء. Contact Us وسنرد في أقرب وقت.
+        </p>
+
+        <a href="mailto:mahmoud.rawnaa2026@gmail.com" class="contact-link reveal-fade" dir="ltr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" width="18" height="18">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          mahmoud.rawnaa2026@gmail.com
+        </a>
+      </div>
+    </section> -->
+<section id="contact" class="section section--light">
+    <div class="section-inner section-inner--center">
+
+        <span class="eyebrow">
+            CONTACT
+        </span>
+
+        <h2 class="section-title">
+            Reach <em>Us</em>
+        </h2>
+
+        <div class="contact-grid">
+
+            <a href="https://wa.me/201XXXXXXXXX" class="contact-card">
+                <h3>Mahmoud</h3>
+                <p>+20 1XX XXX XXXX</p>
+                <span>WhatsApp</span>
+            </a>
+
+            <a href="https://wa.me/201YYYYYYYYY" class="contact-card">
+                <h3>Rawnaa</h3>
+                <p>+20 1YY YYY YYYY</p>
+                <span>WhatsApp</span>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="site-footer">
+      <p>Mahmoud & Rawnaa · August 2026 · Cairo</p>
+      <div class="footer-ornament">✦</div>
+    </footer>
+
+  </main><!-- /main-page -->
+
+
+  <script src="script.js"></script>
+</body>
+</html>
